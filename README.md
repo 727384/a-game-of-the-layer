@@ -1,7 +1,7 @@
 # a-game-of-the-layer
 一个用C++做的增量游戏，使用了`loong-big-integer`中的`lbi.h`。 ~仅适用于Windows。~
 
-特别鸣谢：Kimi（更新日志，代码审查）
+特别鸣谢：Kimi & Deepseek（更新日志，代码审查）
 
 **请在 1.4.6 【v1.4.6】版本及以前使用`lbi_fixed.h`而不是`lbi.h`。**
 

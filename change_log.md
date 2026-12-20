@@ -23,7 +23,7 @@ endgame：e1.79e308 * Layer 0？
 
 离线进度现在是 100 步 1 反馈。
 
-修复了上版本 endgame 是 1 *　Layer 5 而不是 1 * Layer 50 的问题。
+修复了上版本 endgame 是 1 * Layer 5 而不是 1 * Layer 50 的问题。
 
 endgame：达到 1 * Layer 50。
 
